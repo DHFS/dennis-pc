@@ -1,0 +1,14 @@
+# 依赖与构建产物
+web/node_modules/
+web/dist/
+*.local
+
+# 原始报告与传感器 CSV（含序列号、MAC、UUID 等敏感信息，严禁提交到远端）
+reports/raw/
+reports/stress/
+
+# 系统与编辑器文件
+.DS_Store
+.vscode/
+.idea/
+*.log

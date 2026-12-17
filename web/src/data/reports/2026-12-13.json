@@ -1,0 +1,1038 @@
+{
+  "id": "2026-12-13",
+  "meta": {
+    "aidaVersion": "AIDA64 v8.50.8600/cn",
+    "reportDate": "2026-12-13",
+    "reportTime": "13:15",
+    "computerName": "HOMEPC",
+    "os": "Microsoft Windows 11 Pro",
+    "osVersion": "10.0.26300.9974 (Win11 26H2 2026 Update)",
+    "osInstallDate": "2026/11/15",
+    "osLanguage": "简体中文(中国大陆)"
+  },
+  "cpu": {
+    "name": "Intel Core i7-11700K",
+    "fullName": "OctalCore Intel Core i7-11700K, 4900 MHz (49 x 100)",
+    "codename": "Rocket Lake-S",
+    "stepping": "B0",
+    "instructionSets": "x86, x86-64, MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, AVX, AVX2, AVX-512, FMA, AES, SHA",
+    "baseMHz": 3600.0,
+    "currentMHz": 4600.0,
+    "reportedTurboMHz": 4900.0,
+    "multiplierRange": "8x / 83x",
+    "vid": "1.3352 V",
+    "l1Code": "32 KB per core",
+    "l1Data": "48 KB per core",
+    "l2": "512 KB per core  (On-Die, ECC, Full-Speed)",
+    "l3": "16 MB  (On-Die, ECC, Full-Speed)",
+    "socket": "1200 Contact FC-LGA",
+    "process": "14 nm, CMOS, Cu, High-K + Metal Gate",
+    "tdpW": 125.0,
+    "threads": 16,
+    "cores": 8,
+    "avgUsagePct": 11.3
+  },
+  "motherboard": {
+    "name": "Asus TUF Gaming Z590-Plus WiFi",
+    "chipset": "Z590",
+    "socket": "1 LGA1200",
+    "formFactor": "ATX",
+    "slots": "2 PCI-E x1, 2 PCI-E x16, 3 M.2",
+    "memorySlots": "4 DDR4 DIMM",
+    "integrated": "Audio, Video, 2.5GbE LAN, Thunderbolt 4, WiFi",
+    "biosVersion": "0405",
+    "biosDate": "01/15/2021",
+    "uefiBoot": "是",
+    "secureBoot": "已启用"
+  },
+  "memory": {
+    "totalMB": 32623.0,
+    "usedMB": 15109.0,
+    "usagePct": 46.0,
+    "effectiveMHz": 3200.0,
+    "busType": "Dual DDR4 SDRAM",
+    "bandwidth": "51200 MB/秒",
+    "timings": "16-18-18-38  (CL-RCD-RP-RAS)",
+    "commandRate": "2T",
+    "modules": [
+      {
+        "slot": "DIMM2",
+        "name": "G Skill Trident Z RGB F4-3200C16-16GTZR",
+        "size": "16 GB (1 rank, 16 banks)",
+        "type": "DDR4 SDRAM",
+        "xmpSpeed": "DDR4-3200 (1600 MHz)",
+        "jedecSpeed": "DDR4-2666 (1333 MHz)",
+        "xmpVoltage": "1.35 V",
+        "manufactureDate": "第3周 / 2021",
+        "dramVendor": "SK hynix"
+      },
+      {
+        "slot": "DIMM4",
+        "name": "G Skill Trident Z RGB F4-3200C16-16GTZR",
+        "size": "16 GB (1 rank, 16 banks)",
+        "type": "DDR4 SDRAM",
+        "xmpSpeed": "DDR4-3200 (1600 MHz)",
+        "jedecSpeed": "DDR4-2666 (1333 MHz)",
+        "xmpVoltage": "1.35 V",
+        "manufactureDate": "第22周 / 2021",
+        "dramVendor": "SK hynix"
+      }
+    ],
+    "pageFiles": [
+      {
+        "path": "C:\\pagefile.sys",
+        "size": "2048 MB"
+      },
+      {
+        "path": "G:\\pagefile.sys",
+        "size": "10000 MB"
+      }
+    ]
+  },
+  "gpu": {
+    "name": "MSI RTX 3070 Ti (MS-V505)",
+    "codename": "GA104",
+    "architecture": "nVIDIA Ampere",
+    "process": "8 nm",
+    "transistors": "17400 百万",
+    "vram": "8 GB",
+    "memoryType": "GDDR6X (Micron)",
+    "memoryBusWidth": "256 位",
+    "busType": "PCI Express 4.0 x16 @ 1.1 x16",
+    "shaders": "6144  (v6.5)",
+    "tensorCores": "192",
+    "rtCores": "48",
+    "driverVersion": "32.0.16.2124 - nVIDIA ForceWare 621.24",
+    "driverDate": "2026/11/7",
+    "vbios": "Version94.4.5a.0.8f",
+    "usagePct": 42.0,
+    "vramUsed": "2017 MB"
+  },
+  "display": {
+    "name": "Mi Monitor",
+    "size": "597 mm x 336 mm (27.0\")",
+    "aspect": "16:9",
+    "refreshRange": "48 - 120 Hz",
+    "manufactureDate": "第39周 / 2026",
+    "resolution": "3840 x 2160",
+    "refreshHz": 120.0,
+    "scaling": "144 dpi (150 %)"
+  },
+  "sensors": {
+    "chip": "Nuvoton NCT6798D  (ISA A00h)",
+    "temperatures": [
+      {
+        "name": "主板",
+        "value": 27.0,
+        "raw": "27 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "中央处理器(CPU)",
+        "value": 40.0,
+        "raw": "40 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU 封装",
+        "value": 42.0,
+        "raw": "42 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU架构核心",
+        "value": 43.0,
+        "raw": "43 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU核显核心",
+        "value": 32.0,
+        "raw": "32 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU #1/核心 #1",
+        "value": 36.0,
+        "raw": "36 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU #1/核心 #2",
+        "value": 34.0,
+        "raw": "34 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU #1/核心 #3",
+        "value": 34.0,
+        "raw": "34 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU #1/核心 #4",
+        "value": 32.0,
+        "raw": "32 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU #1/核心 #5",
+        "value": 36.0,
+        "raw": "36 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU #1/核心 #6",
+        "value": 35.0,
+        "raw": "35 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU #1/核心 #7",
+        "value": 43.0,
+        "raw": "43 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "CPU #1/核心 #8",
+        "value": 36.0,
+        "raw": "36 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "PCH",
+        "value": 52.0,
+        "raw": "52 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "PCH 二极管",
+        "value": 53.0,
+        "raw": "53 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "VRM",
+        "value": 35.0,
+        "raw": "35 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "图形处理器(GPU)",
+        "value": 39.0,
+        "raw": "39 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "GPU温度",
+        "value": 47.0,
+        "raw": "47 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "GPU 显存",
+        "value": 48.0,
+        "raw": "48 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "WD Blue SN5000 2TB",
+        "value": 28.0,
+        "raw": "28 °C / 28 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "SAMSUNG MZVL2512HCJQ-00B00",
+        "value": 40.0,
+        "raw": "40 °C / 46 °C",
+        "unit": "°C"
+      },
+      {
+        "name": "WDC WD43PURZ-74BWPY0",
+        "value": 32.0,
+        "raw": "32 °C",
+        "unit": "°C"
+      }
+    ],
+    "fans": [
+      {
+        "name": "中央处理器(CPU)",
+        "value": 971.0,
+        "raw": "971 RPM",
+        "unit": "RPM"
+      },
+      {
+        "name": "CPU OPT",
+        "value": 5555.0,
+        "raw": "5555 RPM",
+        "unit": "RPM"
+      },
+      {
+        "name": "#2 机箱",
+        "value": 1033.0,
+        "raw": "1033 RPM",
+        "unit": "RPM"
+      },
+      {
+        "name": "图形处理器(GPU)",
+        "value": 0.0,
+        "raw": "0 RPM  (0%)",
+        "unit": "RPM"
+      },
+      {
+        "name": "GPU 2",
+        "value": 0.0,
+        "raw": "0 RPM  (0%)",
+        "unit": "RPM"
+      }
+    ],
+    "voltages": [
+      {
+        "name": "CPU 核心",
+        "value": 1.368,
+        "raw": "1.368 V",
+        "unit": "V"
+      },
+      {
+        "name": "CPU VID",
+        "value": 1.321,
+        "raw": "1.321 V",
+        "unit": "V"
+      },
+      {
+        "name": "+1.8 V",
+        "value": 1.8,
+        "raw": "1.800 V",
+        "unit": "V"
+      },
+      {
+        "name": "+3.3 V",
+        "value": 3.296,
+        "raw": "3.296 V",
+        "unit": "V"
+      },
+      {
+        "name": "+5 V",
+        "value": 5.0,
+        "raw": "5.000 V",
+        "unit": "V"
+      },
+      {
+        "name": "+12 V",
+        "value": 12.096,
+        "raw": "12.096 V",
+        "unit": "V"
+      },
+      {
+        "name": "+3.3V 待机",
+        "value": 3.392,
+        "raw": "3.392 V",
+        "unit": "V"
+      },
+      {
+        "name": "VBAT 电池",
+        "value": 3.2,
+        "raw": "3.200 V",
+        "unit": "V"
+      },
+      {
+        "name": "DIMM",
+        "value": 1.344,
+        "raw": "1.344 V",
+        "unit": "V"
+      },
+      {
+        "name": "VCCIO",
+        "value": 1.056,
+        "raw": "1.056 V",
+        "unit": "V"
+      },
+      {
+        "name": "GPU 核心",
+        "value": 0.7,
+        "raw": "0.700 V",
+        "unit": "V"
+      },
+      {
+        "name": "GPU PCIe接口",
+        "value": 12.116,
+        "raw": "12.116 V",
+        "unit": "V"
+      },
+      {
+        "name": "GPU 8-pin #1",
+        "value": 12.127,
+        "raw": "12.127 V",
+        "unit": "V"
+      },
+      {
+        "name": "GPU 8-pin #2",
+        "value": 12.126,
+        "raw": "12.126 V",
+        "unit": "V"
+      }
+    ],
+    "currents": [
+      {
+        "name": "GPU PCIe接口",
+        "value": 0.11,
+        "raw": "0.11 A",
+        "unit": "A"
+      },
+      {
+        "name": "GPU 8-pin #1",
+        "value": 1.46,
+        "raw": "1.46 A",
+        "unit": "A"
+      },
+      {
+        "name": "GPU 8-pin #2",
+        "value": 0.66,
+        "raw": "0.66 A",
+        "unit": "A"
+      }
+    ],
+    "power": [
+      {
+        "name": "CPU 封装",
+        "value": 56.84,
+        "raw": "56.84 W",
+        "unit": "W"
+      },
+      {
+        "name": "CPU架构核心",
+        "value": 41.11,
+        "raw": "41.11 W",
+        "unit": "W"
+      },
+      {
+        "name": "图形处理器(GPU)",
+        "value": 27.02,
+        "raw": "27.02 W",
+        "unit": "W"
+      },
+      {
+        "name": "GPU TDP%",
+        "value": 10.0,
+        "raw": "10%",
+        "unit": "W"
+      },
+      {
+        "name": "GPU PCIe接口",
+        "value": 1.36,
+        "raw": "1.36 W",
+        "unit": "W"
+      },
+      {
+        "name": "GPU 8-pin #1",
+        "value": 17.69,
+        "raw": "17.69 W",
+        "unit": "W"
+      },
+      {
+        "name": "GPU 8-pin #2",
+        "value": 7.94,
+        "raw": "7.94 W",
+        "unit": "W"
+      }
+    ]
+  },
+  "storage": {
+    "smartSummary": "确定",
+    "drives": [
+      {
+        "model": "WD Blue SN5000 2TB",
+        "displayName": "WD Blue SN5000 2TB",
+        "detail": "2000 GB, PCI-E 4.0 x4",
+        "kind": "NVMe SSD",
+        "external": false,
+        "smartOk": true,
+        "temperatureC": 28.0,
+        "healthPct": 100.0,
+        "percentageUsed": 0.0,
+        "readTB": 8.31,
+        "writtenTB": 2.17,
+        "powerOnHours": 4204.0,
+        "powerCycles": 462.0,
+        "unsafeShutdowns": 7.0,
+        "mediaErrors": 0.0,
+        "availableSparePct": 100.0,
+        "reallocatedSectors": null,
+        "pendingSectors": null,
+        "uncorrectableSectors": null,
+        "loadCycles": null
+      },
+      {
+        "model": "SAMSUNG MZVL2512HCJQ-00B00",
+        "displayName": "SAMSUNG MZVL2512HCJQ-00B00",
+        "detail": "512 GB, PCI-E 4.0 x4",
+        "kind": "NVMe SSD",
+        "external": false,
+        "smartOk": true,
+        "temperatureC": 40.0,
+        "healthPct": 91.0,
+        "percentageUsed": 9.0,
+        "readTB": 20.25,
+        "writtenTB": 22.8,
+        "powerOnHours": 18734.0,
+        "powerCycles": 1449.0,
+        "unsafeShutdowns": 71.0,
+        "mediaErrors": 0.0,
+        "availableSparePct": 100.0,
+        "reallocatedSectors": null,
+        "pendingSectors": null,
+        "uncorrectableSectors": null,
+        "loadCycles": null
+      },
+      {
+        "model": "WDC WD43PURZ-74BWPY0",
+        "displayName": "TO Exter nal USB 3.0 SCSI Disk Device",
+        "detail": "3726 GB",
+        "kind": "HDD",
+        "external": true,
+        "smartOk": true,
+        "temperatureC": 32.0,
+        "healthPct": null,
+        "percentageUsed": null,
+        "readTB": null,
+        "writtenTB": null,
+        "powerOnHours": 17620.0,
+        "powerCycles": 32.0,
+        "unsafeShutdowns": null,
+        "mediaErrors": null,
+        "availableSparePct": null,
+        "reallocatedSectors": 0.0,
+        "pendingSectors": 0.0,
+        "uncorrectableSectors": 0.0,
+        "loadCycles": 10176.0
+      }
+    ],
+    "partitions": [
+      {
+        "letter": "C:",
+        "label": "Windows",
+        "fileSystem": "NTFS",
+        "totalGB": 200.3,
+        "usedGB": 128.7,
+        "freeGB": 71.6,
+        "freePct": 36.0
+      },
+      {
+        "letter": "D:",
+        "label": "",
+        "fileSystem": "NTFS",
+        "totalGB": 261.5,
+        "usedGB": 59.6,
+        "freeGB": 201.9,
+        "freePct": 77.0
+      },
+      {
+        "letter": "G:",
+        "label": "",
+        "fileSystem": "NTFS",
+        "totalGB": 1863.0,
+        "usedGB": 505.0,
+        "freeGB": 1357.0,
+        "freePct": 73.0
+      },
+      {
+        "letter": "H:",
+        "label": "",
+        "fileSystem": "NTFS",
+        "totalGB": 976.6,
+        "usedGB": 318.7,
+        "freeGB": 657.9,
+        "freePct": 67.0
+      },
+      {
+        "letter": "M:",
+        "label": "",
+        "fileSystem": "NTFS",
+        "totalGB": 2744.0,
+        "usedGB": 1389.0,
+        "freeGB": 1354.0,
+        "freePct": 49.0
+      }
+    ],
+    "physicalMap": [
+      {
+        "model": "SAMSUNG MZVL2512HCJQ-00B00",
+        "size": "476 GB",
+        "letters": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "model": "WD Blue SN5000 2TB",
+        "size": "1863 GB",
+        "letters": [
+          "G"
+        ]
+      },
+      {
+        "model": "TO External USB 3.0",
+        "size": "3726 GB",
+        "letters": [
+          "M",
+          "H"
+        ]
+      }
+    ]
+  },
+  "network": {
+    "adapters": [
+      {
+        "name": "Bluetooth Device (Personal Area Network)",
+        "type": "Bluetooth Ethernet",
+        "speed": "3 Mbps",
+        "connected": false
+      },
+      {
+        "name": "Intel(R) Ethernet Controller (3) I225-V",
+        "type": "Ethernet",
+        "speed": "",
+        "connected": false
+      },
+      {
+        "name": "Intel(R) Wi-Fi 6 AX201 160MHz",
+        "type": "802.11 Wireless Ethernet",
+        "speed": "1441 Mbps",
+        "connected": true
+      },
+      {
+        "name": "Microsoft Wi-Fi Direct Virtual Adapter #2",
+        "type": "802.11 Wireless Ethernet",
+        "speed": "",
+        "connected": false
+      },
+      {
+        "name": "Microsoft Wi-Fi Direct Virtual Adapter",
+        "type": "802.11 Wireless Ethernet",
+        "speed": "",
+        "connected": false
+      }
+    ]
+  },
+  "system": {
+    "lastBoot": "2026/12/13 12:23:41",
+    "uptime": "0 天 0 小时 51 分 40 秒",
+    "firstBoot": "2026/11/16 0:27:12",
+    "totalRuntime": "27 天 12 小时 41 分 43 秒",
+    "longestRuntime": "2 天 8 小时 15 分 1 秒",
+    "restarts": 39.0,
+    "bsodCount": 0.0,
+    "processCount": 304
+  },
+  "security": {
+    "uac": "启用(静音模式)",
+    "systemRestore": "已启用",
+    "dep": "是",
+    "secureBoot": "已启用",
+    "antivirus": [
+      "Windows Defender"
+    ],
+    "firewall": [
+      "Windows 防火墙 10.0.26100.9818 已启用"
+    ],
+    "lastSecurityUpdate": "2026/11/16",
+    "updateCount": 47
+  },
+  "eventLog": {
+    "from": "2026-12-06 17:30:36",
+    "to": "2026-12-13 13:15:21",
+    "counts": {
+      "应用程序/警告": 62,
+      "应用程序/错误": 23,
+      "安全性/Audit Success": 28360,
+      "安全性/Audit Failure": 17,
+      "系统/警告": 103,
+      "系统/错误": 76
+    },
+    "criticalHints": {}
+  },
+  "software": {
+    "installedCount": 155,
+    "autostartCount": 14
+  },
+  "benchmarks": [
+    {
+      "name": "内存读取",
+      "category": "memory",
+      "value": 45515.0,
+      "unit": "MB/秒",
+      "rank": 17,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "6x Core i7-6850K HT",
+          "value": 47746.0
+        },
+        {
+          "cpu": "8x Core i9-11900K HT",
+          "value": 47738.0
+        },
+        {
+          "cpu": "6x Core i7-3960X Extreme HT",
+          "value": 45337.0
+        },
+        {
+          "cpu": "8x Ryzen 7 2700X HT",
+          "value": 44784.0
+        }
+      ]
+    },
+    {
+      "name": "内存写入",
+      "category": "memory",
+      "value": 31035.0,
+      "unit": "MB/秒",
+      "rank": 27,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "16x Atom C3958",
+          "value": 33235.0
+        },
+        {
+          "cpu": "4x Core i7-7700K HT",
+          "value": 32373.0
+        },
+        {
+          "cpu": "8x Xeon X5550 HT",
+          "value": 27388.0
+        },
+        {
+          "cpu": "4x Core i7-3770K HT",
+          "value": 23902.0
+        }
+      ]
+    },
+    {
+      "name": "内存复制",
+      "category": "memory",
+      "value": 34329.0,
+      "unit": "MB/秒",
+      "rank": 25,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "10x Core i9-10900K HT",
+          "value": 37419.0
+        },
+        {
+          "cpu": "8x Xeon X5550 HT",
+          "value": 34772.0
+        },
+        {
+          "cpu": "4x Core i7-6700K HT",
+          "value": 31136.0
+        },
+        {
+          "cpu": "4x Core i7-7700K HT",
+          "value": 30063.0
+        }
+      ]
+    },
+    {
+      "name": "内存延迟",
+      "category": "memory",
+      "value": 63.5,
+      "unit": "ns",
+      "rank": 14,
+      "total": 81,
+      "lowerIsBetter": true,
+      "reference": [
+        {
+          "cpu": "A10-5800K",
+          "value": 62.5
+        },
+        {
+          "cpu": "Core i7-965 Extreme",
+          "value": 63.1
+        },
+        {
+          "cpu": "FX-6100",
+          "value": 63.5
+        },
+        {
+          "cpu": "Core i7-6700K",
+          "value": 63.5
+        }
+      ]
+    },
+    {
+      "name": "CPU CheckMate",
+      "category": "cpu",
+      "value": 5223.0,
+      "unit": "MP/s",
+      "rank": 8,
+      "total": 65,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "16x Ryzen 9 3950X HT",
+          "value": 5482.0
+        },
+        {
+          "cpu": "8x Core i9-11900K HT",
+          "value": 5367.0
+        },
+        {
+          "cpu": "12x Ryzen 9 5900X HT",
+          "value": 4584.0
+        },
+        {
+          "cpu": "20x Xeon E5-2660 v3 HT",
+          "value": 3788.0
+        }
+      ]
+    },
+    {
+      "name": "CPU PhotoWorxx",
+      "category": "cpu",
+      "value": 19380.0,
+      "unit": "兆像素/秒",
+      "rank": 26,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "4x Core i7-6700K HT",
+          "value": 20401.0
+        },
+        {
+          "cpu": "4x Ryzen 5 2400G HT",
+          "value": 19791.0
+        },
+        {
+          "cpu": "4x Core i7-7700K HT",
+          "value": 19333.0
+        },
+        {
+          "cpu": "16x Atom C3958",
+          "value": 17052.0
+        }
+      ]
+    },
+    {
+      "name": "CPU ZLib",
+      "category": "cpu",
+      "value": 912.3,
+      "unit": "MB/秒",
+      "rank": 14,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "16x Xeon E5-2670 HT",
+          "value": 977.6
+        },
+        {
+          "cpu": "8x Core i9-11900K HT",
+          "value": 935.6
+        },
+        {
+          "cpu": "8x Ryzen 7 2700X HT",
+          "value": 745.5
+        },
+        {
+          "cpu": "8x Ryzen 7 1800X HT",
+          "value": 695.3
+        }
+      ]
+    },
+    {
+      "name": "CPU AES",
+      "category": "cpu",
+      "value": 164905.0,
+      "unit": "MB/秒",
+      "rank": 10,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "12x Ryzen 9 5900X HT",
+          "value": 205628.0
+        },
+        {
+          "cpu": "8x Core i9-11900K HT",
+          "value": 172201.0
+        },
+        {
+          "cpu": "16x Ryzen 9 3950X HT",
+          "value": 146639.0
+        },
+        {
+          "cpu": "8x Ryzen 7 2700X HT",
+          "value": 70021.0
+        }
+      ]
+    },
+    {
+      "name": "CPU SHA3",
+      "category": "cpu",
+      "value": 5514.0,
+      "unit": "MB/秒",
+      "rank": 9,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "16x Core i9-12900K HT",
+          "value": 6040.0
+        },
+        {
+          "cpu": "8x Core i9-11900K HT",
+          "value": 5627.0
+        },
+        {
+          "cpu": "20x Xeon E5-2660 v3 HT",
+          "value": 5164.0
+        },
+        {
+          "cpu": "12x Ryzen 9 5900X HT",
+          "value": 5111.0
+        }
+      ]
+    },
+    {
+      "name": "FPU Julia",
+      "category": "fpu",
+      "value": 77022.0,
+      "unit": "",
+      "rank": 14,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "8x Core i9-11900K HT",
+          "value": 78707.0
+        },
+        {
+          "cpu": "6x Core i7-7800X HT",
+          "value": 78361.0
+        },
+        {
+          "cpu": "16x Xeon E5-2670 HT",
+          "value": 62489.0
+        },
+        {
+          "cpu": "6x Core i7-8700K HT",
+          "value": 54731.0
+        }
+      ]
+    },
+    {
+      "name": "FPU Mandel",
+      "category": "fpu",
+      "value": 47614.0,
+      "unit": "",
+      "rank": 13,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "10x Core i9-10900K HT",
+          "value": 53584.0
+        },
+        {
+          "cpu": "8x Core i9-11900K HT",
+          "value": 48665.0
+        },
+        {
+          "cpu": "6x Core i7-7800X HT",
+          "value": 40325.0
+        },
+        {
+          "cpu": "16x Xeon E5-2670 HT",
+          "value": 32939.0
+        }
+      ]
+    },
+    {
+      "name": "FPU SinJulia",
+      "category": "fpu",
+      "value": 10702.0,
+      "unit": "",
+      "rank": 16,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "8x Ryzen 7 1800X HT",
+          "value": 12662.0
+        },
+        {
+          "cpu": "8x Core i9-11900K HT",
+          "value": 11160.0
+        },
+        {
+          "cpu": "6x Core i7-8700K HT",
+          "value": 7752.0
+        },
+        {
+          "cpu": "6x Core i7-990X Extreme HT",
+          "value": 7470.0
+        }
+      ]
+    },
+    {
+      "name": "FP32 Ray-Trace",
+      "category": "fpu",
+      "value": 19341.0,
+      "unit": "KRay/s",
+      "rank": 12,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "10x Core i9-10900K HT",
+          "value": 20336.0
+        },
+        {
+          "cpu": "8x Core i9-11900K HT",
+          "value": 19740.0
+        },
+        {
+          "cpu": "20x Xeon E5-2660 v3 HT",
+          "value": 18704.0
+        },
+        {
+          "cpu": "6x Core i7-7800X HT",
+          "value": 17934.0
+        }
+      ]
+    },
+    {
+      "name": "FP64 Ray-Trace",
+      "category": "fpu",
+      "value": 10708.0,
+      "unit": "KRay/s",
+      "rank": 12,
+      "total": 81,
+      "lowerIsBetter": false,
+      "reference": [
+        {
+          "cpu": "10x Core i9-10900K HT",
+          "value": 11114.0
+        },
+        {
+          "cpu": "8x Core i9-11900K HT",
+          "value": 10887.0
+        },
+        {
+          "cpu": "20x Xeon E5-2660 v3 HT",
+          "value": 10043.0
+        },
+        {
+          "cpu": "6x Core i7-7800X HT",
+          "value": 10034.0
+        }
+      ]
+    }
+  ]
+}

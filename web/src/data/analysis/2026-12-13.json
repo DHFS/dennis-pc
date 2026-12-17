@@ -1,0 +1,118 @@
+{
+  "reportId": "2026-12-13",
+  "healthScore": 84,
+  "headline": "整体健康、近 7 天零蓝屏零硬件错误；主要短板是 BIOS 过旧与后台软件冗余，烤机前需关注 11700K 的高功耗发热。",
+  "summary": [
+    "i7-11700K + RTX 3070 Ti + 32GB DDR4-3200 双通道，属于主流高性能游戏/创作平台，配置均衡。",
+    "三块硬盘 SMART 全部良好，无坏块、无介质错误；系统盘三星 PM9A1 剩余寿命 91%。",
+    "近 7 天事件日志无 WHEA 硬件错误、无 Kernel-Power 意外断电、蓝屏 0 次，系统稳定性良好。",
+    "主板 BIOS 仍是 2021-01 的首发版本 0405，建议在烤机基线测试之前处理。",
+    "后台存在两套罗技驱动、多套 RGB 控制组件以及 14 个开机自启项，会拖慢开机并可能干扰传感器读数。"
+  ],
+  "findings": [
+    {
+      "id": "bios-outdated",
+      "level": "warn",
+      "category": "主板",
+      "title": "BIOS 版本过旧（0405 / 2021-01-15）",
+      "detail": "这是 TUF Z590-Plus WiFi 的首发 BIOS，此后华硕发布过多个版本，包含 Rocket Lake 微码更新、内存兼容性、电压策略与安全漏洞修复。旧 BIOS 的自动电压往往偏高（本次轻载 Vcore 已达 1.368V）。",
+      "suggestion": "到华硕官网下载最新 BIOS，用 EZ Flash 更新。注意：BIOS 更新应在「换水冷前烤机」之前完成，或在两次烤机都结束之后再做，不能夹在两次测试中间，否则对比失去意义。"
+    },
+    {
+      "id": "cpu-power-heat",
+      "level": "warn",
+      "category": "CPU",
+      "title": "11700K 满载功耗高，烤机需重点盯温度",
+      "detail": "11700K 支持 AVX-512，AIDA64 的 FPU 测试会触发 AVX-512 负载。华硕主板默认常放开功耗墙（MCE），满载封装功耗可能达到 200W 以上，风冷或入门水冷容易冲到 95–100°C 并触发降频。",
+      "suggestion": "烤机时重点记录 CPU 封装温度、封装功耗、全核频率和 CPU Throttling 标记；若持续 ≥ 100°C 应立即停止。"
+    },
+    {
+      "id": "cooler-unknown",
+      "level": "good",
+      "category": "散热",
+      "title": "已完成水冷升级：曜越 TT → 酷冷至尊 G360 龙影 2 代（净降 4.5°C）",
+      "detail": "两次 30 分钟 CPU+FPU+Cache 同条件满载对比显示：封装均温从 83.0°C 降至 75.3°C（-7.7°C），峰值从 87.0°C 降至 78.0°C（-9.0°C）；扣除 3.2°C 室温差（25.5°C → 22.3°C）后仍净降 4.5°C（峰值净降 5.8°C），单核热点最高 87°C，全程零降频。",
+      "suggestion": "CPU_OPT 水泵读数随温度在 1700–2606 RPM 波动，建议在 BIOS 设为 80%–100% 定速（或改插 AIO_PUMP 接口）；冷排风扇满载 1768–1965 RPM，可适当调缓曲线换取更低噪音。"
+    },
+    {
+      "id": "software-redundant",
+      "level": "warn",
+      "category": "软件",
+      "title": "驱动/灯效软件冗余",
+      "detail": "同时安装了 Logitech 游戏软件 9.02（旧版）和 Logitech G HUB；另外有 ASUS AURA、Patriot Viper、Kingston AURA、Holtek、ENE、PHISON、WD_BLACK AN1500 等多套 RGB 组件，其中多数对应的硬件并不在这台电脑上。多套程序同时访问 SMBus 可能导致灯效冲突、传感器读数跳变。",
+      "suggestion": "保留 G HUB，卸载 Logitech 游戏软件 9.02；保留华硕 Armoury Crate/AURA，卸载 Patriot、Kingston、Holtek、PHISON、WD_BLACK AN1500 等无关组件。烤机前最好关闭灯效软件，避免干扰 AIDA64 读取传感器。"
+    },
+    {
+      "id": "autostart-many",
+      "level": "info",
+      "category": "软件",
+      "title": "开机自启项较多（14 个）",
+      "detail": "包含多个游戏平台、通信工具与外设驱动常驻项；此外有第三方后台更新服务在开机时频繁启动超时，会拖慢开机速度。",
+      "suggestion": "在任务管理器 → 启动应用 中关闭不常用的自启项，并将非必要的后台更新服务设为手动启动。"
+    },
+    {
+      "id": "windows-update",
+      "level": "info",
+      "category": "系统",
+      "title": "12 月累积安全更新可能未安装",
+      "detail": "最近一次系统安全更新是 2026-11-16 安装的 KB5132061（11 月补丁）。12 月的例行补丁已于 12-08 发布，报告里还未看到。",
+      "suggestion": "打开 设置 → Windows 更新 检查并安装。"
+    },
+    {
+      "id": "unsafe-shutdown",
+      "level": "info",
+      "category": "存储",
+      "title": "系统盘累计异常断电 71 次",
+      "detail": "三星系统盘累计 71 次 Unsafe Shutdown，可能来自以往的强制关机或断电。目前没有造成介质错误。",
+      "suggestion": "尽量避免长按电源键强制关机；如所在地区电压不稳，可以考虑配一台 UPS。"
+    },
+    {
+      "id": "network-wifi",
+      "level": "info",
+      "category": "网络",
+      "title": "目前使用 Wi-Fi 6，2.5G 有线网口未接",
+      "detail": "Wi-Fi 6 AX201 协商速率 1441 Mbps，信号很好；板载 Intel I225-V 2.5GbE 网口处于断开状态。",
+      "suggestion": "如果打游戏对延迟敏感、或需要频繁传大文件，条件允许时可以改走网线。"
+    },
+    {
+      "id": "stable",
+      "level": "good",
+      "category": "稳定性",
+      "title": "系统稳定：0 蓝屏、0 硬件错误",
+      "detail": "事件日志覆盖 12-06 至 12-13，没有 WHEA-Logger（硬件错误）、Kernel-Power 41（意外断电/死机重启）或 BugCheck 记录。零星错误均来自第三方软件服务层面的小问题。",
+      "suggestion": "保持现状即可。"
+    },
+    {
+      "id": "memory-ok",
+      "level": "good",
+      "category": "内存",
+      "title": "内存 XMP 已生效，双通道插法正确",
+      "detail": "2×16GB 芝奇幻光戟（海力士颗粒）插在 DIMM2/DIMM4（A2/B2，推荐插槽），运行 DDR4-3200 CL16-18-18-38，电压 1.344V。实测读取 45.5 GB/s、延迟 63.5 ns，属于该平台正常水平。",
+      "suggestion": "可选：BIOS 里把 Command Rate 从 2T 改为 1T，能小幅降低延迟（改后需做稳定性测试）。"
+    },
+    {
+      "id": "storage-ok",
+      "level": "good",
+      "category": "存储",
+      "title": "三块硬盘健康状态全部良好",
+      "detail": "WD Blue SN5000 2TB 几乎全新（寿命 100%、累计写入 2.17TB）；三星 PM9A1 512GB 系统盘寿命 91%、累计写入 22.8TB；外置 WD Purple 4TB 机械盘通电 17620 小时，重映射/待映射扇区均为 0。",
+      "suggestion": "外置盘是监控级机械盘，重要数据建议在云端或另一块盘上再备份一份。"
+    },
+    {
+      "id": "security-ok",
+      "level": "good",
+      "category": "安全",
+      "title": "基础安全防护齐全",
+      "detail": "Windows Defender 病毒库为最新（12-13），防火墙、安全启动、UAC、DEP 和系统还原均已开启。",
+      "suggestion": "保持开启。"
+    },
+    {
+      "id": "idle-temp-ok",
+      "level": "good",
+      "category": "散热",
+      "title": "待机温度正常",
+      "detail": "CPU 封装 42°C、GPU 47°C、主板 27°C、VRM 35°C、PCH 53°C、硬盘 28–40°C，都在正常范围。",
+      "suggestion": "PCH 53°C 对 Z590 来说偏暖但正常，机箱风道良好的话会更低。"
+    }
+  ]
+}

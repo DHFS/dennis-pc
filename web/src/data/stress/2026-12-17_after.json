@@ -1,0 +1,1700 @@
+{
+  "id": "2026-12-17_after",
+  "stage": "after",
+  "label": "换水冷后（复测）",
+  "coolerName": "酷冷至尊 G360 龙影 2 代",
+  "date": "2026-12-17",
+  "startTime": "23:23:35",
+  "endTime": "23:53:34",
+  "ambientTempC": 22.3,
+  "durationMin": 30.0,
+  "sampleCount": 1336,
+  "stressItems": [
+    "Stress CPU",
+    "Stress FPU",
+    "Stress Cache"
+  ],
+  "idleTempC": 31.3,
+  "avgTempC": 75.3,
+  "maxTempC": 78.0,
+  "coreMaxTempC": 87.0,
+  "surfaceMaxTempC": 68.0,
+  "vrmMaxTempC": 53.0,
+  "moboAvgTempC": 24.0,
+  "avgPowerW": 209.2,
+  "maxPowerW": 216.1,
+  "avgVcoreV": 1.368,
+  "maxVcoreV": 1.403,
+  "avgClockMHz": 4600.0,
+  "minClockMHz": 4598.0,
+  "avgFanRpm": 1768.0,
+  "maxFanRpm": 1965.0,
+  "avgOptRpm": 2606.0,
+  "maxChassisRpm": 1614.0,
+  "throttled": false,
+  "notes": "室温 22.3°C，30 分钟 CPU+FPU+Cache 全程通过",
+  "coreStats": [
+    {
+      "core": "核心 #1",
+      "avgTempC": 60.3,
+      "maxTempC": 75.0
+    },
+    {
+      "core": "核心 #2",
+      "avgTempC": 64.3,
+      "maxTempC": 83.0
+    },
+    {
+      "core": "核心 #3",
+      "avgTempC": 64.9,
+      "maxTempC": 80.0
+    },
+    {
+      "core": "核心 #4",
+      "avgTempC": 68.5,
+      "maxTempC": 87.0
+    },
+    {
+      "core": "核心 #5",
+      "avgTempC": 64.1,
+      "maxTempC": 82.0
+    },
+    {
+      "core": "核心 #6",
+      "avgTempC": 69.4,
+      "maxTempC": 87.0
+    },
+    {
+      "core": "核心 #7",
+      "avgTempC": 61.9,
+      "maxTempC": 81.0
+    },
+    {
+      "core": "核心 #8",
+      "avgTempC": 66.9,
+      "maxTempC": 81.0
+    }
+  ],
+  "samples": [
+    {
+      "elapsedSec": 0,
+      "cpuPackageTempC": 68.6,
+      "cpuCoreMaxTempC": 73.0,
+      "cpuPowerW": 207.9,
+      "cpuClockMHz": 4604.0,
+      "fanRpm": 1482.0,
+      "vrmTempC": 32.4
+    },
+    {
+      "elapsedSec": 10,
+      "cpuPackageTempC": 72.9,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 206.2,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1682.0,
+      "vrmTempC": 35.0
+    },
+    {
+      "elapsedSec": 20,
+      "cpuPackageTempC": 72.3,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 205.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1678.0,
+      "vrmTempC": 36.4
+    },
+    {
+      "elapsedSec": 30,
+      "cpuPackageTempC": 72.6,
+      "cpuCoreMaxTempC": 78.0,
+      "cpuPowerW": 207.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1673.0,
+      "vrmTempC": 37.6
+    },
+    {
+      "elapsedSec": 40,
+      "cpuPackageTempC": 73.3,
+      "cpuCoreMaxTempC": 79.0,
+      "cpuPowerW": 207.8,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1687.0,
+      "vrmTempC": 38.6
+    },
+    {
+      "elapsedSec": 50,
+      "cpuPackageTempC": 73.9,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 206.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1691.0,
+      "vrmTempC": 39.3
+    },
+    {
+      "elapsedSec": 60,
+      "cpuPackageTempC": 74.0,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 207.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1713.0,
+      "vrmTempC": 40.0
+    },
+    {
+      "elapsedSec": 70,
+      "cpuPackageTempC": 74.4,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 208.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1722.0,
+      "vrmTempC": 40.9
+    },
+    {
+      "elapsedSec": 80,
+      "cpuPackageTempC": 75.5,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 207.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1745.0,
+      "vrmTempC": 41.1
+    },
+    {
+      "elapsedSec": 90,
+      "cpuPackageTempC": 75.0,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 207.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1744.0,
+      "vrmTempC": 42.0
+    },
+    {
+      "elapsedSec": 100,
+      "cpuPackageTempC": 74.2,
+      "cpuCoreMaxTempC": 78.0,
+      "cpuPowerW": 207.1,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1726.0,
+      "vrmTempC": 42.0
+    },
+    {
+      "elapsedSec": 110,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 206.8,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1733.0,
+      "vrmTempC": 42.8
+    },
+    {
+      "elapsedSec": 120,
+      "cpuPackageTempC": 74.1,
+      "cpuCoreMaxTempC": 79.0,
+      "cpuPowerW": 207.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1737.0,
+      "vrmTempC": 43.0
+    },
+    {
+      "elapsedSec": 130,
+      "cpuPackageTempC": 74.6,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 206.6,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1733.0,
+      "vrmTempC": 43.0
+    },
+    {
+      "elapsedSec": 140,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 207.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1764.0,
+      "vrmTempC": 43.9
+    },
+    {
+      "elapsedSec": 150,
+      "cpuPackageTempC": 75.7,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 206.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1737.0,
+      "vrmTempC": 44.0
+    },
+    {
+      "elapsedSec": 160,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1782.0,
+      "vrmTempC": 44.0
+    },
+    {
+      "elapsedSec": 170,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 209.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1747.0,
+      "vrmTempC": 44.5
+    },
+    {
+      "elapsedSec": 180,
+      "cpuPackageTempC": 74.4,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 208.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1733.0,
+      "vrmTempC": 45.0
+    },
+    {
+      "elapsedSec": 190,
+      "cpuPackageTempC": 75.5,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1739.0,
+      "vrmTempC": 45.0
+    },
+    {
+      "elapsedSec": 200,
+      "cpuPackageTempC": 75.7,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 208.7,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1773.0,
+      "vrmTempC": 45.0
+    },
+    {
+      "elapsedSec": 210,
+      "cpuPackageTempC": 74.6,
+      "cpuCoreMaxTempC": 86.0,
+      "cpuPowerW": 208.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1779.0,
+      "vrmTempC": 45.0
+    },
+    {
+      "elapsedSec": 220,
+      "cpuPackageTempC": 75.2,
+      "cpuCoreMaxTempC": 86.0,
+      "cpuPowerW": 208.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1747.0,
+      "vrmTempC": 45.9
+    },
+    {
+      "elapsedSec": 230,
+      "cpuPackageTempC": 75.3,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 208.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1782.0,
+      "vrmTempC": 46.0
+    },
+    {
+      "elapsedSec": 240,
+      "cpuPackageTempC": 75.0,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1748.0,
+      "vrmTempC": 46.0
+    },
+    {
+      "elapsedSec": 250,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 208.4,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1755.0,
+      "vrmTempC": 46.0
+    },
+    {
+      "elapsedSec": 260,
+      "cpuPackageTempC": 75.2,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1734.0,
+      "vrmTempC": 46.0
+    },
+    {
+      "elapsedSec": 270,
+      "cpuPackageTempC": 74.7,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 207.8,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1760.0,
+      "vrmTempC": 46.0
+    },
+    {
+      "elapsedSec": 280,
+      "cpuPackageTempC": 74.5,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 207.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1738.0,
+      "vrmTempC": 46.9
+    },
+    {
+      "elapsedSec": 290,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 209.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1746.0,
+      "vrmTempC": 47.0
+    },
+    {
+      "elapsedSec": 300,
+      "cpuPackageTempC": 74.8,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 208.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1743.0,
+      "vrmTempC": 47.0
+    },
+    {
+      "elapsedSec": 310,
+      "cpuPackageTempC": 75.0,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 209.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1720.0,
+      "vrmTempC": 47.0
+    },
+    {
+      "elapsedSec": 320,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 208.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1745.0,
+      "vrmTempC": 47.1
+    },
+    {
+      "elapsedSec": 330,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 210.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1776.0,
+      "vrmTempC": 48.0
+    },
+    {
+      "elapsedSec": 340,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 78.0,
+      "cpuPowerW": 207.8,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1737.0,
+      "vrmTempC": 48.0
+    },
+    {
+      "elapsedSec": 350,
+      "cpuPackageTempC": 75.6,
+      "cpuCoreMaxTempC": 87.0,
+      "cpuPowerW": 207.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1771.0,
+      "vrmTempC": 48.0
+    },
+    {
+      "elapsedSec": 360,
+      "cpuPackageTempC": 74.6,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 209.9,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1761.0,
+      "vrmTempC": 48.0
+    },
+    {
+      "elapsedSec": 370,
+      "cpuPackageTempC": 74.4,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 208.4,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1728.0,
+      "vrmTempC": 48.0
+    },
+    {
+      "elapsedSec": 380,
+      "cpuPackageTempC": 75.0,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 207.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1737.0,
+      "vrmTempC": 48.0
+    },
+    {
+      "elapsedSec": 390,
+      "cpuPackageTempC": 74.5,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1767.0,
+      "vrmTempC": 48.0
+    },
+    {
+      "elapsedSec": 400,
+      "cpuPackageTempC": 74.0,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 207.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1745.0,
+      "vrmTempC": 48.1
+    },
+    {
+      "elapsedSec": 410,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 79.0,
+      "cpuPowerW": 208.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1747.0,
+      "vrmTempC": 49.0
+    },
+    {
+      "elapsedSec": 420,
+      "cpuPackageTempC": 75.9,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 208.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1817.0,
+      "vrmTempC": 49.0
+    },
+    {
+      "elapsedSec": 430,
+      "cpuPackageTempC": 75.7,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 207.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1791.0,
+      "vrmTempC": 49.0
+    },
+    {
+      "elapsedSec": 440,
+      "cpuPackageTempC": 74.1,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 207.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1743.0,
+      "vrmTempC": 49.0
+    },
+    {
+      "elapsedSec": 450,
+      "cpuPackageTempC": 76.1,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1809.0,
+      "vrmTempC": 49.0
+    },
+    {
+      "elapsedSec": 460,
+      "cpuPackageTempC": 74.5,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 207.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1734.0,
+      "vrmTempC": 49.0
+    },
+    {
+      "elapsedSec": 470,
+      "cpuPackageTempC": 75.0,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 209.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1776.0,
+      "vrmTempC": 49.0
+    },
+    {
+      "elapsedSec": 480,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1762.0,
+      "vrmTempC": 49.1
+    },
+    {
+      "elapsedSec": 490,
+      "cpuPackageTempC": 74.2,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 208.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1771.0,
+      "vrmTempC": 49.6
+    },
+    {
+      "elapsedSec": 500,
+      "cpuPackageTempC": 74.3,
+      "cpuCoreMaxTempC": 76.0,
+      "cpuPowerW": 209.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1720.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 510,
+      "cpuPackageTempC": 74.5,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 210.4,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1744.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 520,
+      "cpuPackageTempC": 73.9,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1723.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 530,
+      "cpuPackageTempC": 73.9,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 207.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1710.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 540,
+      "cpuPackageTempC": 73.6,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 207.1,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1726.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 550,
+      "cpuPackageTempC": 74.1,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 207.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1742.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 560,
+      "cpuPackageTempC": 74.6,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 208.8,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1728.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 570,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 77.0,
+      "cpuPowerW": 209.1,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1746.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 580,
+      "cpuPackageTempC": 75.6,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 210.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1765.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 590,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 86.0,
+      "cpuPowerW": 208.5,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1790.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 600,
+      "cpuPackageTempC": 74.1,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 207.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1751.0,
+      "vrmTempC": 50.0
+    },
+    {
+      "elapsedSec": 610,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 209.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1773.0,
+      "vrmTempC": 50.6
+    },
+    {
+      "elapsedSec": 620,
+      "cpuPackageTempC": 74.5,
+      "cpuCoreMaxTempC": 79.0,
+      "cpuPowerW": 209.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1759.0,
+      "vrmTempC": 50.9
+    },
+    {
+      "elapsedSec": 630,
+      "cpuPackageTempC": 74.6,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.9,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1763.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 640,
+      "cpuPackageTempC": 74.8,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.7,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1739.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 650,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 208.7,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1783.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 660,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 78.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1774.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 670,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 208.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1768.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 680,
+      "cpuPackageTempC": 75.0,
+      "cpuCoreMaxTempC": 78.0,
+      "cpuPowerW": 209.8,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1777.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 690,
+      "cpuPackageTempC": 75.0,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.9,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1759.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 700,
+      "cpuPackageTempC": 74.6,
+      "cpuCoreMaxTempC": 79.0,
+      "cpuPowerW": 209.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1742.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 710,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 87.0,
+      "cpuPowerW": 208.8,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1770.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 720,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 207.8,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1746.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 730,
+      "cpuPackageTempC": 74.7,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 209.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1773.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 740,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1755.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 750,
+      "cpuPackageTempC": 75.7,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 210.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1786.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 760,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 208.8,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1772.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 770,
+      "cpuPackageTempC": 74.4,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 209.5,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1733.0,
+      "vrmTempC": 51.0
+    },
+    {
+      "elapsedSec": 780,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 209.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1747.0,
+      "vrmTempC": 51.2
+    },
+    {
+      "elapsedSec": 790,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 86.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1774.0,
+      "vrmTempC": 51.9
+    },
+    {
+      "elapsedSec": 800,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 208.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1760.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 810,
+      "cpuPackageTempC": 75.3,
+      "cpuCoreMaxTempC": 79.0,
+      "cpuPowerW": 207.6,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1765.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 820,
+      "cpuPackageTempC": 74.7,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 210.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1754.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 830,
+      "cpuPackageTempC": 75.5,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1751.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 840,
+      "cpuPackageTempC": 76.1,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 209.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1822.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 850,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1760.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 860,
+      "cpuPackageTempC": 74.8,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 209.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1751.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 870,
+      "cpuPackageTempC": 75.0,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 211.0,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1763.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 880,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 208.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1759.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 890,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 78.0,
+      "cpuPowerW": 210.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1746.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 900,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 208.8,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1764.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 910,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 209.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1816.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 920,
+      "cpuPackageTempC": 75.3,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1762.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 930,
+      "cpuPackageTempC": 75.7,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.7,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1769.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 940,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 210.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1754.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 950,
+      "cpuPackageTempC": 75.6,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 210.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1757.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 960,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1752.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 970,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 210.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1769.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 980,
+      "cpuPackageTempC": 75.0,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 211.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1749.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 990,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1782.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1000,
+      "cpuPackageTempC": 74.7,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 209.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1806.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1010,
+      "cpuPackageTempC": 74.6,
+      "cpuCoreMaxTempC": 79.0,
+      "cpuPowerW": 209.8,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1756.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1020,
+      "cpuPackageTempC": 75.7,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1756.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1030,
+      "cpuPackageTempC": 75.3,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 210.3,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1782.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1040,
+      "cpuPackageTempC": 74.5,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 211.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1742.0,
+      "vrmTempC": 52.8
+    },
+    {
+      "elapsedSec": 1050,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1753.0,
+      "vrmTempC": 52.4
+    },
+    {
+      "elapsedSec": 1060,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 86.0,
+      "cpuPowerW": 209.8,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1773.0,
+      "vrmTempC": 52.8
+    },
+    {
+      "elapsedSec": 1070,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 210.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1761.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1080,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 208.6,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1754.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1090,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 209.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1761.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1100,
+      "cpuPackageTempC": 74.8,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 210.3,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1755.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1110,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 86.0,
+      "cpuPowerW": 210.3,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1776.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1120,
+      "cpuPackageTempC": 74.5,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 210.2,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1781.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1130,
+      "cpuPackageTempC": 75.3,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1764.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1140,
+      "cpuPackageTempC": 75.6,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1784.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1150,
+      "cpuPackageTempC": 75.0,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1754.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1160,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1758.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1170,
+      "cpuPackageTempC": 74.9,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 210.4,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1750.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1180,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1762.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1190,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1790.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1200,
+      "cpuPackageTempC": 75.1,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 210.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1768.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1210,
+      "cpuPackageTempC": 75.3,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 210.7,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1754.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1220,
+      "cpuPackageTempC": 75.2,
+      "cpuCoreMaxTempC": 79.0,
+      "cpuPowerW": 210.9,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1777.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1230,
+      "cpuPackageTempC": 75.8,
+      "cpuCoreMaxTempC": 79.0,
+      "cpuPowerW": 210.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1782.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1240,
+      "cpuPackageTempC": 75.4,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 211.1,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1753.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1250,
+      "cpuPackageTempC": 76.1,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 210.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1766.0,
+      "vrmTempC": 53.0
+    },
+    {
+      "elapsedSec": 1260,
+      "cpuPackageTempC": 76.5,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 208.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1816.0,
+      "vrmTempC": 52.5
+    },
+    {
+      "elapsedSec": 1270,
+      "cpuPackageTempC": 76.1,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1813.0,
+      "vrmTempC": 52.1
+    },
+    {
+      "elapsedSec": 1280,
+      "cpuPackageTempC": 76.4,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 211.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1800.0,
+      "vrmTempC": 52.3
+    },
+    {
+      "elapsedSec": 1290,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 87.0,
+      "cpuPowerW": 210.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1800.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1300,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 209.9,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1844.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1310,
+      "cpuPackageTempC": 76.6,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 209.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1809.0,
+      "vrmTempC": 52.1
+    },
+    {
+      "elapsedSec": 1320,
+      "cpuPackageTempC": 76.6,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 210.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1800.0,
+      "vrmTempC": 52.1
+    },
+    {
+      "elapsedSec": 1330,
+      "cpuPackageTempC": 76.1,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.1,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1813.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1340,
+      "cpuPackageTempC": 76.6,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 208.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1815.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1350,
+      "cpuPackageTempC": 75.9,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 211.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1793.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1360,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 210.0,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1808.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1370,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 77.0,
+      "cpuPowerW": 209.7,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1784.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1380,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 210.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1791.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1390,
+      "cpuPackageTempC": 75.9,
+      "cpuCoreMaxTempC": 79.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1788.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1400,
+      "cpuPackageTempC": 76.4,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 208.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1855.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1410,
+      "cpuPackageTempC": 76.5,
+      "cpuCoreMaxTempC": 86.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1772.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1420,
+      "cpuPackageTempC": 75.7,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 209.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1806.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1430,
+      "cpuPackageTempC": 76.1,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 210.3,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1797.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1440,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 210.0,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1813.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1450,
+      "cpuPackageTempC": 76.6,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 210.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1788.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1460,
+      "cpuPackageTempC": 76.3,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.9,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1804.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1470,
+      "cpuPackageTempC": 76.6,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1819.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1480,
+      "cpuPackageTempC": 75.7,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1831.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1490,
+      "cpuPackageTempC": 76.6,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 210.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1790.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1500,
+      "cpuPackageTempC": 76.6,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 212.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1850.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1510,
+      "cpuPackageTempC": 76.1,
+      "cpuCoreMaxTempC": 86.0,
+      "cpuPowerW": 209.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1825.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1520,
+      "cpuPackageTempC": 75.9,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 207.8,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1806.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1530,
+      "cpuPackageTempC": 75.9,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1782.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1540,
+      "cpuPackageTempC": 75.7,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.8,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1781.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1550,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 209.8,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1782.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1560,
+      "cpuPackageTempC": 76.5,
+      "cpuCoreMaxTempC": 78.0,
+      "cpuPowerW": 211.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1816.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1570,
+      "cpuPackageTempC": 76.6,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 209.8,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1847.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1580,
+      "cpuPackageTempC": 75.8,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 209.3,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1764.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1590,
+      "cpuPackageTempC": 76.3,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1814.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1600,
+      "cpuPackageTempC": 76.3,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1806.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1610,
+      "cpuPackageTempC": 75.9,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 210.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1818.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1620,
+      "cpuPackageTempC": 75.9,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 211.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1783.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1630,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 84.0,
+      "cpuPowerW": 210.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1797.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1640,
+      "cpuPackageTempC": 76.2,
+      "cpuCoreMaxTempC": 86.0,
+      "cpuPowerW": 208.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1807.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1650,
+      "cpuPackageTempC": 75.9,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.5,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1768.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1660,
+      "cpuPackageTempC": 76.3,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1849.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1670,
+      "cpuPackageTempC": 76.2,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 210.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1811.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1680,
+      "cpuPackageTempC": 76.1,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 208.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1791.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1690,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 209.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1832.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1700,
+      "cpuPackageTempC": 76.1,
+      "cpuCoreMaxTempC": 87.0,
+      "cpuPowerW": 210.0,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1805.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1710,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 210.1,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1778.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1720,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 78.0,
+      "cpuPowerW": 211.6,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1762.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1730,
+      "cpuPackageTempC": 75.6,
+      "cpuCoreMaxTempC": 82.0,
+      "cpuPowerW": 210.4,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1759.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1740,
+      "cpuPackageTempC": 76.3,
+      "cpuCoreMaxTempC": 80.0,
+      "cpuPowerW": 210.8,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1825.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1750,
+      "cpuPackageTempC": 76.0,
+      "cpuCoreMaxTempC": 81.0,
+      "cpuPowerW": 210.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1789.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1760,
+      "cpuPackageTempC": 76.2,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 211.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1830.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1770,
+      "cpuPackageTempC": 76.7,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 209.2,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1826.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1780,
+      "cpuPackageTempC": 75.6,
+      "cpuCoreMaxTempC": 85.0,
+      "cpuPowerW": 210.2,
+      "cpuClockMHz": 4599.0,
+      "fanRpm": 1834.0,
+      "vrmTempC": 52.0
+    },
+    {
+      "elapsedSec": 1790,
+      "cpuPackageTempC": 76.1,
+      "cpuCoreMaxTempC": 83.0,
+      "cpuPowerW": 210.9,
+      "cpuClockMHz": 4600.0,
+      "fanRpm": 1780.0,
+      "vrmTempC": 52.0
+    }
+  ]
+}
