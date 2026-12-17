@@ -272,9 +272,9 @@ export function StressComparePanel({ runs }: StressComparePanelProps) {
         ? `${beforeRun.avgOptRpm ?? '-'} / ${beforeRun.maxChassisRpm ?? '-'} RPM`
         : '-',
       afterVal: afterRun
-        ? `${afterRun.avgOptRpm ?? '-'} / ${afterRun.maxChassisRpm ?? '-'} RPM`
+        ? `${afterRun.avgOptRpm != null ? `${afterRun.avgOptRpm} RPM` : 'AIO_PUMP 全速'} / ${afterRun.maxChassisRpm ?? '-'} RPM`
         : '待测试',
-      delta: { text: afterRun ? '已对比' : '待换后数据', tone: 'neutral' },
+      delta: { text: afterRun ? '水泵已改接 AIO_PUMP' : '待换后数据', tone: 'neutral' },
     },
   ]
 
@@ -497,7 +497,7 @@ export function StressComparePanel({ runs }: StressComparePanelProps) {
             <h2 className="section-title">8 核满载平均温度与核间温差</h2>
             <span className="section-sub mono">
               换前核间差 {beforeCoreSpread ?? '-'}°C
-              {afterCoreSpread != null ? ` · 换后 ${afterCoreSpread}°C（全核均降 6–9.6°C）` : ''}
+              {afterCoreSpread != null ? ` · 换后 ${afterCoreSpread}°C（全核均显著降温）` : ''}
             </span>
           </div>
           <div className="panel">
@@ -597,16 +597,24 @@ export function StressComparePanel({ runs }: StressComparePanelProps) {
           </div>
           <ul className="summary-list">
             <li>
-              <strong>真实降温效果扎实</strong>：实测 CPU 封装均温从 83.0°C 降至 75.3°C（-7.7°C），峰值从 87.0°C 降至 78.0°C（-9.0°C）；扣除两次 3.2°C 的室温差后，封装均温仍净降 <strong>4.5°C</strong>、峰值净降 <strong>5.8°C</strong>，单核热点（87°C）彻底远离 100°C 降频红线。
+              <strong>真实降温效果扎实</strong>：实测 CPU 封装均温从 {beforeRun.avgTempC}°C 降至{' '}
+              {afterRun.avgTempC}°C（{deltaAvg.text}），峰值从 {beforeRun.maxTempC}°C 降至{' '}
+              {afterRun.maxTempC}°C（{deltaMax.text}）；扣除室温差后，封装均温净降{' '}
+              <strong>{netDeltaT.text}</strong>、峰值净降{' '}
+              <strong>{formatDelta(beforePeakDeltaT, afterPeakDeltaT, '°C').text}</strong>
+              ，单核热点最高 {afterRun.coreMaxTempC ?? '-'}°C，彻底远离 100°C 降频红线。
             </li>
             <li>
-              <strong>供电与机箱协同受益</strong>：满载 VRM 供电峰值从 58°C 降至 53°C，机箱 #2 风扇峰值转速下降 230 RPM（1844 → 1614 RPM），整体排热压力明显减轻。
+              <strong>水泵与供电表现稳健</strong>：水泵改接主板 <code>AIO_PUMP</code>{' '}
+              全速运行后，30 分钟满载全程温升更平稳；满载 VRM 供电峰值由 {beforeRun.vrmMaxTempC ?? '-'}°C
+              降至 {afterRun.vrmMaxTempC ?? '-'}°C，全核稳定锁定 {afterRun.avgClockMHz ?? '-'} MHz，零降频。
             </li>
             <li>
-              <strong>水泵与风扇曲线可进一步优化</strong>：换后 CPU_OPT 读数在空闲 1700 RPM 与满载 2606 RPM 间随温度波动，若水泵接在 CPU_OPT 上，建议在 BIOS 改为 80%–100% 恒定转速（或改插主板 AIO_PUMP 接口）；同时冷排风扇满载均值 1768 RPM、峰值 1965 RPM，鉴于当前温度余量充足，可适当调缓 75°C 附近的风扇曲线换取更低噪音。
+              <strong>冷排风扇静音优化空间</strong>：满载 CPU 风扇均值 {afterRun.avgFanRpm ?? '-'} RPM、峰值{' '}
+              {afterRun.maxFanRpm ?? '-'} RPM，鉴于当前满载封装温度在 {afterRun.avgTempC}°C 左右余量充足，可在 BIOS 中适当放缓 75°C 附近的风扇曲线换取更低噪音。
             </li>
             <li>
-              <strong>可以放心升级主板 BIOS 了</strong>：换水冷前后同变量对比已圆满闭环，现在可以把 2021 年首发版 BIOS 0405 升级到华硕最新版，并顺便开启 Resizable BAR，为后续升级 4K 显卡做好准备。
+              <strong>可以放心升级主板 BIOS 了</strong>：换水冷前后同变量对比已圆满闭环，现在可以把 2021 年首发版 BIOS 0405 升级到华硕最新版，并开启 Resizable BAR，为后续升级 4K 显卡做好准备。
             </li>
           </ul>
         </section>
